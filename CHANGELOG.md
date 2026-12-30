@@ -2,6 +2,18 @@
 
 本文件记录 `dsh-doubao-link` 的版本变更。
 
+## 1.0.1 (2026-12-31)
+
+**变更**
+
+- 侧栏中文标签由「豆包网页版」改为「Doubao 网页版」，与 DeepSeek 网页版 / MiMo 网页版 / ChatGLM 网页版 的「英文品牌名 + 网页版」命名保持一致；英文标签仍为 `Doubao Web`，面板标题与中文元数据同步更新。
+- 仅调整显示名称，包名 `dsh-doubao-link`、仓库名、模块 id、UI slot id、入口 URL 与 guest 分区均不变。
+
+**分发**
+
+- GitHub：`https://github.com/jyz48prsbr-netizen/dsh-doubao-link`
+- npm：`dsh-doubao-link@1.0.1`
+
 ## 1.0.0 (2026-12-30)
 
 **首个双渠道发布版本**

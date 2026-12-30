@@ -15,7 +15,7 @@ window.__ModuleLoader__.load({
 
     const DICT = {
       zh: {
-        panel: '豆包',
+        panel: 'Doubao 网页版',
         loading: '正在加载原生豆包网页版…',
         retry: '重试',
         unsupported: '当前环境不支持内嵌浏览器（需要 DSH 桌面版）。',
@@ -247,7 +247,7 @@ window.__ModuleLoader__.load({
           // Resolve the label from the browser language directly, NOT from this
           // plugin's locale dictionary: other plugins (e.g. the sidebar entry
           // manager) call this function from their own locale scope.
-          label: () => (String(navigator.language || 'zh').toLowerCase().indexOf('zh') === 0 ? '豆包网页版' : 'Doubao Web'),
+          label: () => (String(navigator.language || 'zh').toLowerCase().indexOf('zh') === 0 ? 'Doubao 网页版' : 'Doubao Web'),
           locale: NS,
         }, function PanelIcon({ size }) {
           return h(EntryIcon, { size })

@@ -1,7 +1,7 @@
 {
   "name": "dsh-doubao-link",
-  "version": "1.0.0",
-  "description": "在左侧栏增加入口，点击后通过 DSH 内置浏览器面板打开原生豆包网页版。",
+  "version": "1.0.1",
+  "description": "在左侧栏增加入口，点击后通过 DSH 内置浏览器面板打开原生 Doubao 网页版。",
   "license": "MIT",
   "type": "module",
   "repository": {

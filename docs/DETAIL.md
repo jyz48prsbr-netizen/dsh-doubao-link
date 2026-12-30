@@ -1,10 +1,10 @@
-# 豆包网页版入口
+# Doubao 网页版入口
 
 在 DeepSeek Harness 左侧导航栏增加一个入口，点击后在**主内容区直接内嵌**原生豆包网页版 `https://www.doubao.com/chat/`，不跳出界面、不消耗 Harness 会话 token。
 
 ## 使用
 
-点击左侧栏的「豆包网页版」入口，主区域会用 Electron `<webview>` 加载原生网页版。加载失败或页面退出时，面板内会显示错误与「重试」按钮，不会影响整个应用。
+点击左侧栏的「Doubao 网页版」入口，主区域会用 Electron `<webview>` 加载原生网页版。加载失败或页面退出时，面板内会显示错误与「重试」按钮，不会影响整个应用。
 
 ## 为什么用 webview 而不是 iframe
 

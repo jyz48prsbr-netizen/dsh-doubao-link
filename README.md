@@ -1,6 +1,6 @@
 # dsh-doubao-link
 
-在 DeepSeek Harness 左侧栏增加一个「豆包网页版」入口，点击后在主内容区直接内嵌原生豆包网页版 `https://www.doubao.com/chat/`——不跳出界面、不消耗 Harness 会话 token。
+在 DeepSeek Harness 左侧栏增加一个「Doubao 网页版」入口，点击后在主内容区直接内嵌原生豆包网页版 `https://www.doubao.com/chat/`——不跳出界面、不消耗 Harness 会话 token。
 
 ## 功能
 

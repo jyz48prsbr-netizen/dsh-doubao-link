@@ -1,0 +1,64 @@
+{
+  "name": "dsh-doubao-link",
+  "version": "1.0.0",
+  "description": "在左侧栏增加入口，点击后通过 DSH 内置浏览器面板打开原生豆包网页版。",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jyz48prsbr-netizen/dsh-doubao-link.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "web-link",
+    "sidebar",
+    "doubao"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "README.md",
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-sidebar-browser"
+      ]
+    },
+    "compatibility": {
+      "dsh": ">=0.2.0-rc.1 <0.5.0-0"
+    }
+  },
+  "author": "口口口口亦大",
+  "homepage": "https://github.com/jyz48prsbr-netizen/dsh-doubao-link#readme",
+ "bugs": {
+    "url": "https://github.com/jyz48prsbr-netizen/dsh-doubao-link/issues"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.1 <0.5.0-0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Doubao Web",
+    "description": "Adds a left-sidebar entry that opens the native Doubao web app in DSH's in-app browser panel.",
+    "detail": "docs/DETAIL.md"
+  }
+}
